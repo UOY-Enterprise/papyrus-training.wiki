@@ -10,7 +10,7 @@
 |Composite Structure Diagrams|2||
 |Component Diagrams|2||
 |Deployment Diagrams|2||
-|Use case Diagrams|1||
+|Use case Diagrams|1|[(1)](https://www.youtube.com/watch?v=FPa13PfuylI)|
 |Activity Diagrams|1||
 |State machine Diagrams|1||
 |Communication Diagrams|1||
