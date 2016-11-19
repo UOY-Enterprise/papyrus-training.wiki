@@ -8,7 +8,7 @@
 |Object Diagrams|1||
 |Package Diagrams|1||
 |Composite Structure Diagrams|2||
-|Component Diagrams|2||
+|Component Diagrams|2|[(1)](https://www.youtube.com/watch?v=LjVANw_QseI)|
 |Deployment Diagrams|2||
 |Use case Diagrams|1|[(1)](https://www.youtube.com/watch?v=FPa13PfuylI)|
 |Activity Diagrams|1||
