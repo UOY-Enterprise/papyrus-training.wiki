@@ -1,34 +1,34 @@
 |Topics|Popularity|Resources|
 |---|---|---|
 |**Basics**|||
-|Introduction to the Eclipse environment and the Papyrus perspective|||
-|Structuring models and reusing elements across diagrams|||
+|Introduction to the Eclipse environment and the Papyrus perspective|2||
+|Structuring models and reusing elements across diagrams|2||
 |**UML Diagrams**|||
-|Class Diagrams|||
-|Object Diagrams|||
-|Package Diagrams|||
-|Composite Structure Diagrams|||
-|Component Diagrams|||
-|Deployment Diagrams|||
-|Use case Diagrams|||
-|Activity Diagrams|||
-|State machine Diagrams|||
-|Communication Diagrams|||
-|Sequence Diagrams|||
-|Timing Diagrams|||
-|Interaction overview Diagrams|||
+|Class Diagrams|1||
+|Object Diagrams|1||
+|Package Diagrams|1||
+|Composite Structure Diagrams|2||
+|Component Diagrams|2||
+|Deployment Diagrams|2||
+|Use case Diagrams|1||
+|Activity Diagrams|1||
+|State machine Diagrams|1||
+|Communication Diagrams|1||
+|Sequence Diagrams|1||
+|Timing Diagrams|1||
+|Interaction overview Diagrams|1||
 |**SysML**|||
-|Block Definition Diagrams|||
-|Internal Block Diagrams|||
-|Requirement Diagrams|||
-|Parametric Diagrams|||
-|Requirement tables|||
-|Allocation tables|||
-|Extending/Customising Papyrus using Profiles|||
-|Adding custom properties to model elements/diagrams|||
-|Customising the appearance of model elements|||
-|Metamodelling|||
-|Creating and instantiating custom metamodels with EMF/Ecore|||
-|Automated Model Management|||
-|Validating UML/SysML/domain-specific models against bespoke constraints/validation rules|||
-|Generating code/text from UML/SysML/domain-specific models|||
+|Block Definition Diagrams|1||
+|Internal Block Diagrams|1||
+|Requirement Diagrams|1||
+|Parametric Diagrams|1||
+|Requirement tables|1||
+|Allocation tables|1||
+|**Extending/Customising Papyrus using Profiles**|||
+|Adding custom properties to model elements/diagrams|2||
+|Customising the appearance of model elements|2||
+|**Metamodelling**|||
+|Creating and instantiating custom metamodels with EMF/Ecore|1||
+|**Automated Model Management**|||
+|Validating UML/SysML/domain-specific models against bespoke constraints/validation rules|2||
+|Generating code/text from UML/SysML/domain-specific models|2||
