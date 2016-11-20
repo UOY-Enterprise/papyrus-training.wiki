@@ -32,4 +32,4 @@
 |**Automated Model Management**|||
 |Validating UML/SysML/domain-specific<br>models against bespoke constraints/validation rules|2||
 |Generating code/text from UML/SysML/<br>domain-specific models|2||
-*In these videos a custom menu item called "MDSD 14/15" is used at several points. You can use the "New Child" menu to navigate to the same elements the MDSD 14/15 menu includes.
+*In these videos a custom menu item called "MDSD 14/15" is used at several points. You can use the "New Child" menu to navigate to the same elements the "MDSD 14/15" menu includes.
