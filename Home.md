@@ -26,7 +26,7 @@
 |Allocation tables|1||
 |**Extending/Customising Papyrus using Profiles**|||
 |Adding custom properties to model elements/diagrams|2|- [New PaletteConfiguration editor](https://www.youtube.com/watch?v=XnhxHPksbjc)|
-|Customising the appearance of model elements|2||
+|Customising the appearance of model elements|2|- [Stereotype Display Via CSS](https://www.youtube.com/watch?v=Q_HeulkxHiI)|
 |**Metamodelling**|||
 |Creating and instantiating custom metamodels with EMF/Ecore|1||
 |**Automated Model Management**|||
