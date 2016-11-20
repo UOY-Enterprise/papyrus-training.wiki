@@ -1,7 +1,7 @@
 |Topics|Popularity|Resources|
 |---|:-:|---|
 |**Basics**|||
-|Introduction to the Eclipse environment and the<br>Papyrus perspective|2||
+|Introduction to the Eclipse environment and the<br>Papyrus perspective|2|[Link 1](https://www.youtube.com/watch?v=ZcgmXRhN_98)|
 |Structuring models and reusing elements across<br>diagrams|2||
 |**UML Diagrams**|||
 |Class Diagrams|1|[Link 1 (3:10 - 8:00)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
