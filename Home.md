@@ -8,13 +8,13 @@
 |Object Diagrams|1||
 |Package Diagrams|1||
 |Composite Structure Diagrams|2||
-|Component Diagrams|2|[Link 1](https://www.youtube.com/watch?v=LjVANw_QseI)<br>[Link 2* (0:00 - 3:10)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
+|Component Diagrams|2|- [Papyrus 2.0: Component diagrams](https://www.youtube.com/watch?v=LjVANw_QseI)<br>- [Papyrus: Component, Class, Sequence Diagrams* (0:00 - 3:10)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
 |Deployment Diagrams|2||
-|Use case Diagrams|1|[Link 1](https://www.youtube.com/watch?v=FPa13PfuylI)|
+|Use case Diagrams|1|- [Papyrus 2.0: Use Case Diagrams](https://www.youtube.com/watch?v=FPa13PfuylI)|
 |Activity Diagrams|1||
 |State machine Diagrams|1||
 |Communication Diagrams|1||
-|Sequence Diagrams|1|[Link 1* (8:00 - 16:40)](https://www.youtube.com/watch?v=AkOsZZEQa4M)<br>[Reference Fragments](https://www.youtube.com/watch?v=aqaPcZq4lPc)|
+|Sequence Diagrams|1|- [Papyrus: Component, Class, Sequence Diagrams* (8:00 - 16:40)](https://www.youtube.com/watch?v=AkOsZZEQa4M)<br>- [Reference Fragments](https://www.youtube.com/watch?v=aqaPcZq4lPc)|
 |Timing Diagrams|1||
 |Interaction overview Diagrams|1||
 |**SysML**|||
@@ -31,5 +31,5 @@
 |Creating and instantiating custom metamodels with EMF/Ecore|1||
 |**Automated Model Management**|||
 |Validating UML/SysML/domain-specific models against bespoke constraints/validation rules|2||
-|Generating code/text from UML/SysML/ domain-specific models|2|[Link 1](https://www.youtube.com/watch?v=nw182D69k0M)<br>[Generate Lists](https://www.youtube.com/watch?v=xk1X4pVVwjo)<br>[Generate Maps](https://www.youtube.com/watch?v=I40ahfNWc-0)|
+|Generating code/text from UML/SysML/ domain-specific models|2|- [Codegen (EMF)](https://www.youtube.com/watch?v=nw182D69k0M)<br>- [Generating lists from Papyrus models using EMF](https://www.youtube.com/watch?v=xk1X4pVVwjo)<br>- [Generating maps from Papyrus models using EMF](https://www.youtube.com/watch?v=I40ahfNWc-0)|
 *In these videos a custom menu item called "MDSD 14/15" is used at several points. You can use the "New Child" menu to navigate to the same elements the "MDSD 14/15" menu includes.
