@@ -15,7 +15,7 @@
 |State machine Diagrams|1||
 |Communication Diagrams|1||
 |Sequence Diagrams|1|- [Papyrus: Component, Class, Sequence Diagrams* (8:00 - 16:40)](https://www.youtube.com/watch?v=AkOsZZEQa4M)<br>- [Reference Fragments](https://www.youtube.com/watch?v=aqaPcZq4lPc)<br>- [2015/16: Papyrus Introduction 2B (1:40 - 11:50)](https://www.youtube.com/watch?v=LCdZkc6FMqw)|
-|Timing Diagrams|1|- [Papyrus Eclipse: Timing Diagram|(https://www.youtube.com/watch?v=GaHhQrv1xQc)
+|Timing Diagrams|1|- [Papyrus Eclipse: Timing Diagram](https://www.youtube.com/watch?v=GaHhQrv1xQc)|
 |Interaction overview Diagrams|1|- [Papyrus Eclipse: Interaction Overview diagram](https://www.youtube.com/watch?v=aP-DhUdwvGs)|
 |**SysML**|||
 |Block Definition Diagrams|1||
