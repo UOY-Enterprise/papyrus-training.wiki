@@ -1,8 +1,8 @@
 |Topics|Popularity|Resources|
 |---|:-:|---|
 |**Basics**|||
-|Introduction to the Eclipse environment and the Papyrus perspective|2||
-|Structuring models and reusing elements across diagrams|2||
+|Introduction to the Eclipse environment and the<br>Papyrus perspective|2||
+|Structuring models and reusing elements across<br>diagrams|2||
 |**UML Diagrams**|||
 |Class Diagrams|1|[Link 1 (3:10 - 8:00)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
 |Object Diagrams|1||
@@ -28,7 +28,7 @@
 |Adding custom properties to model elements/diagrams|2||
 |Customising the appearance of model elements|2||
 |**Metamodelling**|||
-|Creating and instantiating custom metamodels with<br>EMF/Ecore|1||
+|Creating and instantiating custom<br>metamodels with EMF/Ecore|1||
 |**Automated Model Management**|||
-|Validating UML/SysML/domain-specific models against<br>bespoke constraints/validation rules|2||
-|Generating code/text from UML/SysML/domain-specific<br>models|2||
+|Validating UML/SysML/domain-specific<br>models against bespoke constraints/validation rules|2||
+|Generating code/text from UML/SysML/<br>domain-specific models|2||
