@@ -25,8 +25,8 @@
 |Requirement tables|1||
 |Allocation tables|1||
 |**Extending/Customising Papyrus using Profiles**|||
-|Adding custom properties to model elements/diagrams|2|- [New PaletteConfiguration editor](https://www.youtube.com/watch?v=XnhxHPksbjc)|
-|Customising the appearance of model elements|2|- [Stereotype Display Via CSS](https://www.youtube.com/watch?v=Q_HeulkxHiI)<br>- [Layers](https://www.youtube.com/watch?v=x6lnWwD47ZI)|
+|Adding custom properties to model elements/diagrams|2|- [Papyrus Eclipse: New PaletteConfiguration editor](https://www.youtube.com/watch?v=XnhxHPksbjc)<br>- [Papyrus Eclipse: Papyrus UML Profiles and Stereotypes Simplified Creation and Update](https://www.youtube.com/watch?v=quoDrUtsFsI)|
+|Customising the appearance of model elements|2|- [Stereotype Display Via CSS](https://www.youtube.com/watch?v=Q_HeulkxHiI)<br>- [Papyrus Eclipse: Layers](https://www.youtube.com/watch?v=x6lnWwD47ZI)|
 |**Metamodelling**|||
 |Creating and instantiating custom metamodels with EMF/Ecore|1||
 |**Automated Model Management**|||
