@@ -1,7 +1,7 @@
 |Topics|Popularity|Resources|
 |---|:-:|---|
 |**Basics**|||
-|Introduction to the Eclipse environment and the Papyrus perspective|2|- [MDSD papyrus intro*](https://www.youtube.com/watch?v=ZcgmXRhN_98)<br>- [2015/16: Papyrus introduction lecture (3:40 - )](https://www.youtube.com/watch?v=lxpO4PqEJQI&index=3)|
+|Introduction to the Eclipse environment and the Papyrus perspective|2|- [2014/15 MDSD papyrus intro*](https://www.youtube.com/watch?v=ZcgmXRhN_98)<br>- [2015/16: Papyrus introduction lecture (3:40 - 18:20 & 25:00 - 28:30)](https://www.youtube.com/watch?v=lxpO4PqEJQI&index=3)|
 |Structuring models and reusing elements across diagrams|2||
 |**UML Diagrams**|||
 |Class Diagrams|1|- [Papyrus: Component, Class, Sequence Diagrams* (3:10 - 8:00)](https://www.youtube.com/watch?v=AkOsZZEQa4M)<br>- [MDSD papyrus intro* (4:40 - 8:15)](https://www.youtube.com/watch?v=ZcgmXRhN_98)|
