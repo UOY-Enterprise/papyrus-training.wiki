@@ -14,7 +14,7 @@
 |Activity Diagrams|1||
 |State machine Diagrams|1||
 |Communication Diagrams|1||
-|Sequence Diagrams|1|[Link 1* (8:00 - 16:40)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
+|Sequence Diagrams|1|[Link 1* (8:00 - 16:40)](https://www.youtube.com/watch?v=AkOsZZEQa4M)<br>[Reference Fragments](https://www.youtube.com/watch?v=aqaPcZq4lPc)|
 |Timing Diagrams|1||
 |Interaction overview Diagrams|1||
 |**SysML**|||
