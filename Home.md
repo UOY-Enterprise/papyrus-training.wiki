@@ -25,7 +25,7 @@
 |Requirement tables|1||
 |Allocation tables|1||
 |**Extending/Customising Papyrus using Profiles**|||
-|Adding custom properties to model elements/diagrams|2||
+|Adding custom properties to model elements/diagrams|2|- [New PaletteConfiguration editor](https://www.youtube.com/watch?v=XnhxHPksbjc)|
 |Customising the appearance of model elements|2||
 |**Metamodelling**|||
 |Creating and instantiating custom metamodels with EMF/Ecore|1||
