@@ -25,7 +25,7 @@
 |Requirement tables|1||
 |Allocation tables|1||
 |**Extending/Customising Papyrus using Profiles**|||
-|Adding custom properties to model elements/diagrams|2|- [Papyrus Eclipse: New PaletteConfiguration editor](https://www.youtube.com/watch?v=XnhxHPksbjc)<br>- [Papyrus Eclipse: Papyrus UML Profiles and Stereotypes Simplified Creation and Update](https://www.youtube.com/watch?v=quoDrUtsFsI)|
+|Adding custom properties to model elements/diagrams|2|- [Papyrus Eclipse: New PaletteConfiguration editor](https://www.youtube.com/watch?v=XnhxHPksbjc)<br>- [Papyrus Eclipse: Papyrus UML Profiles and Stereotypes Simplified Creation and Update](https://www.youtube.com/watch?v=quoDrUtsFsI)<br> -[D. Kolovos: Creating a SysML extension profile in Papyrus Part 1](https://www.youtube.com/watch?v=f3fqytGKhMU) & [Part 2](https://www.youtube.com/watch?v=8qZYG1Fxo6o)|
 |Customising the appearance of model elements|2|- [Stereotype Display Via CSS](https://www.youtube.com/watch?v=Q_HeulkxHiI)<br>- [Papyrus Eclipse: Layers](https://www.youtube.com/watch?v=x6lnWwD47ZI)|
 |**Metamodelling**|||
 |Creating and instantiating custom metamodels with EMF/Ecore|1||
