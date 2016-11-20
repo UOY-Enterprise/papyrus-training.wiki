@@ -28,7 +28,7 @@
 |Adding custom properties to model elements/diagrams|2||
 |Customising the appearance of model elements|2||
 |**Metamodelling**|||
-|Creating and instantiating custom metamodels with EMF/Ecore|1||
+|Creating and instantiating custom metamodels with<br>EMF/Ecore|1||
 |**Automated Model Management**|||
-|Validating UML/SysML/domain-specific models against bespoke constraints/validation rules|2||
-|Generating code/text from UML/SysML/domain-specific models|2||
+|Validating UML/SysML/domain-specific models against<br>bespoke constraints/validation rules|2||
+|Generating code/text from UML/SysML/domain-specific<br>models|2||
