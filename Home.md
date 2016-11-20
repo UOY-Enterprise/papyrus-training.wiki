@@ -1,20 +1,20 @@
 |Topics|Popularity|Resources|
 |---|:-:|---|
 |**Basics**|||
-|Introduction to the Eclipse environment and the<br>Papyrus perspective|2|[Link 1](https://www.youtube.com/watch?v=ZcgmXRhN_98)|
+|Introduction to the Eclipse environment and the<br>Papyrus perspective|2|[Link 1*](https://www.youtube.com/watch?v=ZcgmXRhN_98)|
 |Structuring models and reusing elements across<br>diagrams|2||
 |**UML Diagrams**|||
-|Class Diagrams|1|[Link 1 (3:10 - 8:00)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
+|Class Diagrams|1|[Link 1* (3:10 - 8:00)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
 |Object Diagrams|1||
 |Package Diagrams|1||
 |Composite Structure Diagrams|2||
-|Component Diagrams|2|[Link 1](https://www.youtube.com/watch?v=LjVANw_QseI)<br>[Link 2 (0:00 - 3:10)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
+|Component Diagrams|2|[Link 1](https://www.youtube.com/watch?v=LjVANw_QseI)<br>[Link 2* (0:00 - 3:10)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
 |Deployment Diagrams|2||
 |Use case Diagrams|1|[Link 1](https://www.youtube.com/watch?v=FPa13PfuylI)|
 |Activity Diagrams|1||
 |State machine Diagrams|1||
 |Communication Diagrams|1||
-|Sequence Diagrams|1|[Link 1 (8:00 - 16:40)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
+|Sequence Diagrams|1|[Link 1* (8:00 - 16:40)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
 |Timing Diagrams|1||
 |Interaction overview Diagrams|1||
 |**SysML**|||
@@ -32,3 +32,4 @@
 |**Automated Model Management**|||
 |Validating UML/SysML/domain-specific<br>models against bespoke constraints/validation rules|2||
 |Generating code/text from UML/SysML/<br>domain-specific models|2||
+*In these videos a custom menu item called "MDSD 14/15" is used at several points. You can use the "New Child" menu to navigate to the same elements the MDSD 14/15 menu includes.
