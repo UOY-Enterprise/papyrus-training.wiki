@@ -2,7 +2,7 @@
 |---|:-:|---|
 |**Basics**|||
 |Introduction to the Eclipse environment and the Papyrus perspective|2|- [2014/15 MDSD papyrus intro*](https://www.youtube.com/watch?v=ZcgmXRhN_98)<br>- [2015/16: Papyrus introduction 1 (3:40 - 18:20 & 25:00 - 28:30)](https://www.youtube.com/watch?v=lxpO4PqEJQI&index=3)<br> - [MDSD16/17: Intro 3, Papyrus overview](https://www.youtube.com/watch?v=CeLvBYHvGOA)|
-|Structuring models and reusing elements across diagrams|2||
+|Structuring models and reusing elements across diagrams|2|- [Papyrus 2.0: Working with multiple model files](https://www.youtube.com/watch?v=l7c1HORYyX8)|
 |**UML Diagrams**|||
 |Class Diagrams|1|- [Papyrus: Component, Class, Sequence Diagrams* (3:10 - 8:00)](https://www.youtube.com/watch?v=AkOsZZEQa4M)<br>- [MDSD papyrus intro* (4:40 - 8:15)](https://www.youtube.com/watch?v=ZcgmXRhN_98)|
 |Object Diagrams|1||
