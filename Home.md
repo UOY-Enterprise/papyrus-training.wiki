@@ -1,5 +1,5 @@
 |Topics|Popularity|Resources|
-|-|:-:|-------------|
+|---|:-:|---|
 |**Basics**|||
 |Introduction to the Eclipse environment and the Papyrus perspective|2||
 |Structuring models and reusing elements across diagrams|2||
