@@ -1,8 +1,8 @@
 |Topics|Popularity|Resources|
 |---|:-:|---|
 |**Basics**|||
-|Introduction to the Eclipse environment and the<br>Papyrus perspective|2|- [MDSD papyrus intro*](https://www.youtube.com/watch?v=ZcgmXRhN_98)|
-|Structuring models and reusing elements across<br>diagrams|2||
+|Introduction to the Eclipse environment and the Papyrus perspective|2|- [MDSD papyrus intro*](https://www.youtube.com/watch?v=ZcgmXRhN_98)|
+|Structuring models and reusing elements across diagrams|2||
 |**UML Diagrams**|||
 |Class Diagrams|1|- [Papyrus: Component, Class, Sequence Diagrams* (3:10 - 8:00)](https://www.youtube.com/watch?v=AkOsZZEQa4M)<br>- [MDSD papyrus intro* (4:40 - 8:15)](https://www.youtube.com/watch?v=ZcgmXRhN_98)|
 |Object Diagrams|1||
@@ -28,8 +28,8 @@
 |Adding custom properties to model elements/diagrams|2||
 |Customising the appearance of model elements|2||
 |**Metamodelling**|||
-|Creating and instantiating custom<br>metamodels with EMF/Ecore|1||
+|Creating and instantiating custom metamodels with EMF/Ecore|1||
 |**Automated Model Management**|||
-|Validating UML/SysML/domain-specific<br>models against bespoke constraints/validation rules|2||
-|Generating code/text from UML/SysML/<br>domain-specific models|2|[Link 1](https://www.youtube.com/watch?v=nw182D69k0M)<br>[Generate Lists](https://www.youtube.com/watch?v=xk1X4pVVwjo)<br>[Generate Maps](https://www.youtube.com/watch?v=I40ahfNWc-0)|
+|Validating UML/SysML/domain-specific models against bespoke constraints/validation rules|2||
+|Generating code/text from UML/SysML/ domain-specific models|2|[Link 1](https://www.youtube.com/watch?v=nw182D69k0M)<br>[Generate Lists](https://www.youtube.com/watch?v=xk1X4pVVwjo)<br>[Generate Maps](https://www.youtube.com/watch?v=I40ahfNWc-0)|
 *In these videos a custom menu item called "MDSD 14/15" is used at several points. You can use the "New Child" menu to navigate to the same elements the "MDSD 14/15" menu includes.
