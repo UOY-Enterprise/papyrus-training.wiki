@@ -31,5 +31,5 @@
 |Creating and instantiating custom<br>metamodels with EMF/Ecore|1||
 |**Automated Model Management**|||
 |Validating UML/SysML/domain-specific<br>models against bespoke constraints/validation rules|2||
-|Generating code/text from UML/SysML/<br>domain-specific models|2|[Link 1](https://www.youtube.com/watch?v=nw182D69k0M)|
+|Generating code/text from UML/SysML/<br>domain-specific models|2|[Link 1](https://www.youtube.com/watch?v=nw182D69k0M)<br>[Generate Lists](https://www.youtube.com/watch?v=xk1X4pVVwjo)<br>[Generate Maps](https://www.youtube.com/watch?v=I40ahfNWc-0)|
 *In these videos a custom menu item called "MDSD 14/15" is used at several points. You can use the "New Child" menu to navigate to the same elements the "MDSD 14/15" menu includes.
