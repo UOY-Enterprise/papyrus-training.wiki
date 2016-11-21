@@ -18,7 +18,7 @@
 |Timing Diagrams|2||
 |Interaction overview Diagrams|2||
 |**SysML**|||
-|Block Definition Diagrams|2|- [Drawing Block Diagrams with Papyrus and SysML](https://www.youtube.com/watch?v=JqcP0rLYSa0), [Part 2](https://www.youtube.com/watch?v=QJcQZxoqEZw) & [Part 3](https://www.youtube.com/watch?v=c2DnCs4QbDg)|
+|Block Definition Diagrams|2|- [Drawing Block Diagrams with Papyrus and SysML Part 1](https://www.youtube.com/watch?v=JqcP0rLYSa0), [Part 2](https://www.youtube.com/watch?v=QJcQZxoqEZw) & [Part 3](https://www.youtube.com/watch?v=c2DnCs4QbDg)|
 |Internal Block Diagrams|3||
 |Requirement Diagrams|5||
 |Parametric Diagrams|3||
