@@ -28,7 +28,7 @@
 |Adding custom properties to model elements/diagrams|7|- [D. Kolovos: Creating a SysML extension profile in Papyrus Part 1](https://www.youtube.com/watch?v=f3fqytGKhMU) & [Part 2](https://www.youtube.com/watch?v=8qZYG1Fxo6o)|
 |Customising the appearance of model elements|4||
 |**Metamodelling**|||
-|Creating and instantiating custom metamodels with EMF/Ecore|5||
+|Creating and instantiating custom metamodels with EMF/Ecore|5|[EMF/Ecore tutorial from Epsilon](http://www.eclipse.org/epsilon/doc/articles/reflective-emf-tutorial/)|
 |**Automated Model Management**|||
 |Validating UML/SysML/domain-specific models against bespoke constraints/validation rules|5||
 |Generating code/text from UML/SysML/ domain-specific models|6||
