@@ -10,7 +10,7 @@
 |Composite Structure Diagrams|5||
 |Component Diagrams|3|- [Papyrus 2.0: Component diagrams](https://www.youtube.com/watch?v=LjVANw_QseI)<br>- [Papyrus: Component, Class, Sequence Diagrams* (0:00 - 3:10)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
 |Deployment Diagrams|2||
-|Use case Diagrams|3|- [Papyrus 2.0: Use Case Diagrams](https://www.youtube.com/watch?v=FPa13PfuylI)|
+|Use case Diagrams|3|- [Papyrus 2.0: Use Case Diagrams](https://www.youtube.com/watch?v=FPa13PfuylI)<br>- [Basics of Use Case Diagrams in Eclipse with Papyrus (4:30 - 11:40)](https://www.youtube.com/watch?v=wuRDaN_7xq8)|
 |Activity Diagrams|3||
 |State machine Diagrams|5||
 |Communication Diagrams|2||
