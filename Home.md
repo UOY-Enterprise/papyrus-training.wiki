@@ -63,7 +63,7 @@
 |Allocation tables||
 |**Extending/Customising Papyrus using Profiles**||
 |Adding custom properties to model elements/diagrams|- [Papyrus Eclipse: New PaletteConfiguration editor](https://www.youtube.com/watch?v=XnhxHPksbjc)<br>- [Papyrus Eclipse: Papyrus UML Profiles and Stereotypes Simplified Creation and Update](https://www.youtube.com/watch?v=quoDrUtsFsI)|
-|Customising the appearance of model elements|4|- [Stereotype Display Via CSS](https://www.youtube.com/watch?v=Q_HeulkxHiI)<br>- [Papyrus Eclipse: Layers](https://www.youtube.com/watch?v=x6lnWwD47ZI)<br>- [Papyrus Eclipse: Text alignment and constraint label](https://www.youtube.com/watch?v=5iDlenPtgqQ)|
+|Customising the appearance of model elements|- [Stereotype Display Via CSS](https://www.youtube.com/watch?v=Q_HeulkxHiI)<br>- [Papyrus Eclipse: Layers](https://www.youtube.com/watch?v=x6lnWwD47ZI)<br>- [Papyrus Eclipse: Text alignment and constraint label](https://www.youtube.com/watch?v=5iDlenPtgqQ)|
 |**Metamodelling**||
 |Creating and instantiating custom metamodels with EMF/Ecore||
 |**Automated Model Management**||
