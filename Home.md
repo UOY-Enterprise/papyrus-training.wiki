@@ -13,7 +13,7 @@
 |Use case Diagrams|3|- [Papyrus 2.0: Use Case Diagrams](https://www.youtube.com/watch?v=FPa13PfuylI)<br>- [Basics of Use Case Diagrams in Eclipse with Papyrus (4:30 - 11:40)](https://www.youtube.com/watch?v=wuRDaN_7xq8)|
 |Activity Diagrams|3|- [Basics of Activity Diagrams in Eclipse with Papyrus (2:55 - 19:52)](https://www.youtube.com/watch?v=G4RMgO0gi-k)|
 |State machine Diagrams|5||
-|Communication Diagrams|2||
+|Communication Diagrams|2|- [Basics of UML Communication Diagrams for Robustness Analysis with Papyrus](https://www.youtube.com/watch?v=_UWK-dvo07Q)|
 |Sequence Diagrams|3|- [Papyrus: Component, Class, Sequence Diagrams* (8:00 - 16:40)](https://www.youtube.com/watch?v=AkOsZZEQa4M)<br>- [Reference Fragments](https://www.youtube.com/watch?v=aqaPcZq4lPc)<br>- [2015/16: Papyrus Introduction 2B (1:40 - 11:50)](https://www.youtube.com/watch?v=LCdZkc6FMqw)|
 |Timing Diagrams|2|- [Papyrus Eclipse: Timing Diagram](https://www.youtube.com/watch?v=GaHhQrv1xQc)|
 |Interaction overview Diagrams|2|- [Papyrus Eclipse: Interaction Overview diagram](https://www.youtube.com/watch?v=aP-DhUdwvGs)|
