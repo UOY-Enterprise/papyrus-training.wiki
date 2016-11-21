@@ -58,12 +58,12 @@
 |Block Definition Diagrams||
 |Internal Block Diagrams||
 |Requirement Diagrams||
-|Parametric Diagrams||
+|Parametric Diagrams|- [Papyrus Eclipse: Parametric Diagram](https://www.youtube.com/watch?v=7PXAI3GBRvU)|
 |Requirement tables||
 |Allocation tables||
 |**Extending/Customising Papyrus using Profiles**||
 |Adding custom properties to model elements/diagrams|- [Papyrus Eclipse: New PaletteConfiguration editor](https://www.youtube.com/watch?v=XnhxHPksbjc)<br>- [Papyrus Eclipse: Papyrus UML Profiles and Stereotypes Simplified Creation and Update](https://www.youtube.com/watch?v=quoDrUtsFsI)|
-|Customising the appearance of model elements|- [Stereotype Display Via CSS](https://www.youtube.com/watch?v=Q_HeulkxHiI)<br>- [Papyrus Eclipse: Layers](https://www.youtube.com/watch?v=x6lnWwD47ZI)<br>- [Papyrus Eclipse: Text alignment and constraint label](https://www.youtube.com/watch?v=5iDlenPtgqQ)|
+|Customising the appearance of model elements|- [Stereotype Display Via CSS](https://www.youtube.com/watch?v=Q_HeulkxHiI)<br>- [Papyrus Eclipse: Layers](https://www.youtube.com/watch?v=x6lnWwD47ZI)<br>- [Papyrus Eclipse: Text alignment and constraint label](https://www.youtube.com/watch?v=5iDlenPtgqQ)<br>- [Papyrus Eclipse: Custom SVG shapes with CSS](https://www.youtube.com/watch?v=90Qt9a_0c-k)|
 |**Metamodelling**||
 |Creating and instantiating custom metamodels with EMF/Ecore||
 |**Automated Model Management**||
