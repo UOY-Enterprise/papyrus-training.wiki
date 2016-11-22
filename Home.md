@@ -25,12 +25,12 @@
 |Requirement tables|2||
 |Allocation tables|2||
 |**Extending/Customising Papyrus using Profiles**|||
-|Adding custom properties to model elements/diagrams|7|- [D. Kolovos: Creating a SysML extension profile in Papyrus Part 1](https://www.youtube.com/watch?v=f3fqytGKhMU) & [Part 2](https://www.youtube.com/watch?v=8qZYG1Fxo6o)|
+|Adding custom properties to model elements/diagrams|7|- [Creating a SysML extension profile in Papyrus Part 1](https://www.youtube.com/watch?v=f3fqytGKhMU), [Part 2](https://www.youtube.com/watch?v=8qZYG1Fxo6o)
 |Customising the appearance of model elements|4||
 |**Metamodelling**|||
 |Creating and instantiating custom metamodels with EMF/Ecore|5|[EMF/Ecore tutorial from Epsilon](http://www.eclipse.org/epsilon/doc/articles/reflective-emf-tutorial/)|
 |**Automated Model Management**|||
-|Validating UML/SysML/domain-specific models against bespoke constraints/validation rules|5||
+|Validating UML/SysML/domain-specific models against bespoke constraints/validation rules|5| [Creating a SysML extension profile in Papyrus Part 3](https://www.youtube.com/watch?v=5P7BmNjccaU)|
 |Generating code/text from UML/SysML/ domain-specific models|6||
 *In these videos a custom menu item called "MDSD 14/15" is used at several points. You can use the "New Child" menu to navigate to the same elements the "MDSD 14/15" menu includes.
 
