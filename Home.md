@@ -1,3 +1,5 @@
+This page contains links to YouTube videos and tutorials demonstrating different aspects of Papyrus and the Eclipse Modeling Framework. The first table contains high-quality resources (e.g. step-by-step tutorials, videos with voice) while the second one (Additional Material) contains resources of lesser quality, which however, may still be useful. The "Popularity" column of the first table reflects the number of "votes" the topic received in the Google Form / Doodle poll.
+
 |Topics|Popularity|Resources|
 |---|:-:|---|
 |**Basics**|||
@@ -34,7 +36,7 @@
 |Generating code/text from UML/SysML/ domain-specific models|6||
 *In these videos a custom menu item called "MDSD 14/15" is used at several points. You can use the "New Child" menu to navigate to the same elements the "MDSD 14/15" menu includes.
 
-##Extra material##
+##Additional Material##
 
 |Topics|Resources|
 |---|---|
