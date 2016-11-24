@@ -57,8 +57,8 @@ This page contains links to YouTube videos and tutorials demonstrating different
 |Timing Diagrams|- [Papyrus Eclipse: Timing Diagram](https://www.youtube.com/watch?v=GaHhQrv1xQc)|
 |Interaction overview Diagrams|- [Papyrus Eclipse: Interaction Overview diagram](https://www.youtube.com/watch?v=aP-DhUdwvGs)|
 |**SysML**||
-|Block Definition Diagrams|[SysML and Papyrus: part A (23:30 - 37:15) & (59:20 - 1:17:00)](https://www.youtube.com/watch?v=1RR8yomqWjE)|
-|Internal Block Diagrams|[SysML and Papyrus - part B (continued from [Part A (see above))](https://www.youtube.com/watch?v=1RR8yomqWjE)](https://www.youtube.com/watch?v=uVp64IOpE2A)|
+|Block Definition Diagrams|- [SysML and Papyrus: part A (23:30 - 37:15) & (59:20 - 1:17:00)](https://www.youtube.com/watch?v=1RR8yomqWjE)|
+|Internal Block Diagrams|- [SysML and Papyrus - part B (continued from [Part A (see above))](https://www.youtube.com/watch?v=1RR8yomqWjE)](https://www.youtube.com/watch?v=uVp64IOpE2A)|
 |Requirement Diagrams||
 |Parametric Diagrams|- [Papyrus Eclipse: Parametric Diagram](https://www.youtube.com/watch?v=7PXAI3GBRvU)|
 |Requirement tables||
