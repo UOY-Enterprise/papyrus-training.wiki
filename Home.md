@@ -33,7 +33,7 @@ This page contains links to YouTube videos and tutorials demonstrating different
 |Creating and instantiating custom metamodels with EMF/Ecore|5|- [EMF/Ecore tutorial from Epsilon (article)](http://www.eclipse.org/epsilon/doc/articles/reflective-emf-tutorial/)|
 |**Automated Model Management**|||
 |Validating UML/SysML/domain-specific models against bespoke constraints/validation rules|5|- [Creating a SysML extension profile in Papyrus Part 3](https://www.youtube.com/watch?v=5P7BmNjccaU)<br>- [Constraints in Papyrus (article)](https://wiki.eclipse.org/Papyrus/UserGuide/Papyrus_Constraints) |
-|Generating code/text from UML/SysML/ domain-specific models|6|[Generating code from Papyrus class diagrams using Epsilon (EGX & EGL) ](https://www.youtube.com/watch?v=oZhPKER7Ufs)<br>- Generating code from SysML requirement diagrams created in Papyrus using Epsilon (coming soon)|
+|Generating code/text from UML/SysML/ domain-specific models|6|- [Generating code from Papyrus class diagrams using Epsilon (EGX & EGL) ](https://www.youtube.com/watch?v=oZhPKER7Ufs)<br>- Generating code from SysML requirement diagrams created in Papyrus using Epsilon (coming soon)|
 *In these videos a custom menu item called "MDSD 14/15" is used at several points. You can use the "New Child" menu to navigate to the same elements the "MDSD 14/15" menu includes.
 
 ##Additional Material##
