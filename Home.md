@@ -9,7 +9,7 @@ This page contains links to YouTube videos and tutorials demonstrating different
 |Class Diagrams|6|- [Papyrus: Component, Class, Sequence Diagrams* (3:10 - 8:00)](https://www.youtube.com/watch?v=AkOsZZEQa4M)<br>- [MDSD papyrus intro* (4:40 - 8:15)](https://www.youtube.com/watch?v=ZcgmXRhN_98)<br>- [Basics of Java Class Diagrams in Eclipse with Papyrus](https://www.youtube.com/watch?v=Pim22rLtsW0&t=299s)|
 |Object Diagrams|3||
 |Package Diagrams|1||
-|Composite Structure Diagrams|5||
+|Composite Structure Diagrams|5|(Coming soon...)|
 |Component Diagrams|3|- [Papyrus 2.0: Component diagrams](https://www.youtube.com/watch?v=LjVANw_QseI)<br>- [Papyrus: Component, Class, Sequence Diagrams* (0:00 - 3:10)](https://www.youtube.com/watch?v=AkOsZZEQa4M)|
 |Deployment Diagrams|2||
 |Use case Diagrams|3|- [Papyrus 2.0: Use Case Diagrams](https://www.youtube.com/watch?v=FPa13PfuylI)<br>- [Basics of Use Case Diagrams in Eclipse with Papyrus (4:30 - 11:40)](https://www.youtube.com/watch?v=wuRDaN_7xq8)|
@@ -22,7 +22,7 @@ This page contains links to YouTube videos and tutorials demonstrating different
 |**SysML**|||
 |Block Definition Diagrams|2|- [Drawing Block Diagrams with Papyrus and SysML Part 1](https://www.youtube.com/watch?v=JqcP0rLYSa0), [Part 2](https://www.youtube.com/watch?v=QJcQZxoqEZw) & [Part 3](https://www.youtube.com/watch?v=c2DnCs4QbDg)|
 |Internal Block Diagrams|3||
-|Requirement Diagrams|5||
+|Requirement Diagrams|5|(Coming soon...)|
 |Parametric Diagrams|3||
 |Requirement tables|2||
 |Allocation tables|2||
