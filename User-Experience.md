@@ -1,4 +1,4 @@
-Papyrus's user-interface can be overwhelming as, so far, the focus of the project has been standards compliance and strong support for profiles. As Papyrus is becoming more mature and stable, new initiatives that target user experience are in progress/planned for the near future. An example of such an initiative (funded by CEA) is Papyrus for Information Modelling, which is a customisation of Papyrus for users predominately interested in modeling the static structure of information with UML class diagrams:
+Papyrus's user-interface can be overwhelming as, so far, the focus of the project has been on standards compliance and strong support for profiles. As Papyrus is becoming more mature and stable, new initiatives that target user experience are in progress/planned for the near future. An example of such an initiative (funded by CEA) is Papyrus for Information Modelling, which is a customisation of Papyrus for users predominately interested in modeling the static structure of information with UML class diagrams:
 
 * https://wiki.eclipse.org/Papyrus_for_Information_Modeling/Customization_Guide
 * https://wiki.eclipse.org/Papyrus_for_Information_Modeling
